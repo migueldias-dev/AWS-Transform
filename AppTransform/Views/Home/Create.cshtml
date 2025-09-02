@@ -1,0 +1,37 @@
+@model AppTransform.Models.Person
+@{
+    ViewData["Title"] = "Nova Pessoa";
+}
+
+<div class="container">
+    <h1>Nova Pessoa</h1>
+    
+    <form asp-action="Create" method="post">
+        <div class="mb-3">
+            <label asp-for="Name" class="form-label">Nome</label>
+            <input asp-for="Name" class="form-control" />
+            <span asp-validation-for="Name" class="text-danger"></span>
+        </div>
+        
+        <div class="mb-3">
+            <label asp-for="Email" class="form-label">Email</label>
+            <input asp-for="Email" class="form-control" type="email" />
+            <span asp-validation-for="Email" class="text-danger"></span>
+        </div>
+        
+        <div class="mb-3">
+            <label asp-for="Phone" class="form-label">Telefone</label>
+            <input asp-for="Phone" class="form-control" />
+            <span asp-validation-for="Phone" class="text-danger"></span>
+        </div>
+        
+        <div class="mb-3">
+            <label asp-for="City" class="form-label">Cidade</label>
+            <input asp-for="City" class="form-control" />
+            <span asp-validation-for="City" class="text-danger"></span>
+        </div>
+        
+        <button type="submit" class="btn btn-primary">Salvar</button>
+        <a href="@Url.Action("Index")" class="btn btn-secondary">Cancelar</a>
+    </form>
+</div>
