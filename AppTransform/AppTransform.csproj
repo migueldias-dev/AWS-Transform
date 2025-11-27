@@ -1,4 +1,4 @@
-<Project Sdk="Microsoft.NET.Sdk.Web">
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
 
   <PropertyGroup>
     <TargetFramework>netcoreapp3.1</TargetFramework>
@@ -10,6 +10,15 @@
     <PackageReference Include="NHibernate.NetCore" Version="3.1.0" />
     <PackageReference Include="System.Data.SQLite.Core" Version="1.0.118" />
     <PackageReference Include="Serilog.AspNetCore" Version="3.4.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="DataBridge">
+      <HintPath>..\..\Repositorio\Liberar\netcoreapp3.1\DataBridge.dll</HintPath>
+    </Reference>
+    <Reference Include="ModelLibrary">
+      <HintPath>..\..\Repositorio\Liberar\netcoreapp3.1\ModelLibrary.dll</HintPath>
+    </Reference>
   </ItemGroup>
 
 </Project>
